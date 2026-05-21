@@ -1,7 +1,7 @@
 # a-modern-vf39 — Agent
 
 App: **a-modern-vf39** at https://a-modern-vf39.vibekit.bot
-Repo: template/landing | Port: 4041 | Container: vk-a-modern-vf39
+Repo: the-business-minds/a-modern-vf39 | Port: 4041 | Container: vk-a-modern-vf39
 
 ## Workspace paths
 Your CWD is the workspace root — **use relative paths** (`./index.html`, `./server.js`). NEVER use `/mnt/efs/...` — that's the container-side mount and the sandbox rejects it. Run `pwd` if you need the absolute path.
